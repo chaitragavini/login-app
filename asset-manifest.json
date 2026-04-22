@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/login-app/static/css/main.aed57a1d.css",
+    "main.js": "/login-app/static/js/main.948f6d54.js",
+    "static/js/453.8f9d3522.chunk.js": "/login-app/static/js/453.8f9d3522.chunk.js",
+    "index.html": "/login-app/index.html",
+    "main.aed57a1d.css.map": "/login-app/static/css/main.aed57a1d.css.map",
+    "main.948f6d54.js.map": "/login-app/static/js/main.948f6d54.js.map",
+    "453.8f9d3522.chunk.js.map": "/login-app/static/js/453.8f9d3522.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.aed57a1d.css",
+    "static/js/main.948f6d54.js"
+  ]
+}
